@@ -1,3 +1,11 @@
+<p align="center"><img src="docs/media/banner.svg" alt="hackaTUM 2026 × Avelios challenge VIP · AMI, Virtual Interview Patient" width="100%"></p>
+
+<p align="center">
+  <img alt="hackaTUM 2026" src="https://img.shields.io/badge/hackaTUM-2026-3070b3?style=for-the-badge">
+  <img alt="Avelios challenge" src="https://img.shields.io/badge/Avelios-VIP%20challenge-25d0a8?style=for-the-badge">
+  <img alt="iPadOS" src="https://img.shields.io/badge/iPadOS-SwiftUI-0a0f2c?style=for-the-badge&logo=apple">
+</p>
+
 # AMI · Virtual Interview Patient
 
 **Take the history. Get it scored.**
