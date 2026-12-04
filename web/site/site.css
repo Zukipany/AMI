@@ -27,7 +27,7 @@ body { font: 16px/1.5 Inter, -apple-system, system-ui, sans-serif; color: var(--
     linear-gradient(64deg, transparent calc(50% - .5px), var(--line) 50%, transparent calc(50% + .5px)) 96% 0 / 30% 100% no-repeat; opacity: .9; }
 .navy::after { content: ""; position: absolute; width: 70vw; height: 70vw; right: -12vw; top: 38%; border-radius: 50%; border: 1px solid rgba(40,70,160,.25); pointer-events: none; }
 
-.top { display: flex; align-items: center; gap: 36px; height: 96px; padding: 0 30px; z-index: 2; }
+.top { display: flex; align-items: center; gap: 36px; height: 140px; padding: 0 30px; z-index: 2; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--white); text-decoration: none; font-weight: 600; font-size: 22px; letter-spacing: .01em; }
 .brand svg { width: 20px; height: 20px; fill: var(--white); }
 .menu { display: flex; gap: 34px; flex: 1; }
@@ -350,9 +350,8 @@ html.pitch #step-interview.focus .exitfull { display: none; }   /* the pitch: th
 .lock[hidden] { display: none; } .lock .ic { width: 14px; height: 14px; }
 .dxlist:empty { display: none; }
 
-.appbar .mark.cap { width: auto; height: 26px; }
 
-.brand .brandcap { height: 24px; width: auto; }
+.brand .brandmark { height: 124px; width: auto; display: block; }
 
 .dxpill:disabled { opacity: .45; cursor: default; }
 

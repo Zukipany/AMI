@@ -92,7 +92,7 @@ struct RootView: View {
     /// Name and logo above the top line, never on it.
     private var header: some View {
         HStack(alignment: .lastTextBaseline, spacing: 10) {
-            Text("AMI").font(.display(.title)).foregroundStyle(Theme.ink)
+            Image("Logo").resizable().scaledToFit().frame(height: Theme.crossCenter.y - 8).accessibilityLabel(Text("AMI"))
         }
         .padding(.leading, Theme.crossCenter.x + Theme.crossArm + 18)
         .frame(height: Theme.crossCenter.y - 8, alignment: .bottom)
